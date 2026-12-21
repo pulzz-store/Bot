@@ -9,7 +9,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
 
     steps:
       - name: Checkout repository
@@ -34,14 +34,25 @@ jobs:
               -Dorg.gradle.internal.http.connectionTimeout=60000 \
               -Dorg.gradle.internal.http.socketTimeout=60000 \
               && break
-            echo "Build percobaan $attempt gagal (kemungkinan rate-limit 429), menunggu 20 detik sebelum retry..."
+            echo "Build percobaan $attempt gagal, menunggu 20 detik sebelum retry..."
             sleep 20
             if [ "$attempt" -eq 2 ]; then exit 1; fi
           done
 
+      - name: Rename APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/JP-Asisten-Pro-v3.1.apk
+
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: AsistenJP-v3-OppoA18-debug
-          path: app/build/outputs/apk/debug/*.apk
+          name: JP-Asisten-Pro-v3.1-OppoA18
+          path: app/build/outputs/apk/debug/JP-Asisten-Pro-v3.1.apk
           retention-days: 30
+
+      - name: Upload APK ke GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v3.1-run-${{ github.run_number }}
+          name: JP Asisten Pro v3.1 (Run #${{ github.run_number }})
+          body: APK siap pasang langsung tanpa ekstrak ZIP untuk Oppo A18.
+          files: app/build/outputs/apk/debug/JP-Asisten-Pro-v3.1.apk
