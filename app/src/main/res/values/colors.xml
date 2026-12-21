@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cool light iOS Frosted Glass palette (no neon gradients) -->
+    <color name="bg_base">#EDF1F5</color>
+    <color name="bg_surface">#E5EBF1</color>
+    <color name="glass_card">#D8FFFFFF</color>
+    <color name="glass_card_strong">#EBFFFFFF</color>
+    <color name="glass_border">#FFFFFFFF</color>
+    <color name="glass_border_subtle">#221E293B</color>
+    <color name="glass_input">#99F4F7FA</color>
+    <color name="glass_segmented_bg">#181C2430</color>
+    <color name="glass_overlay_bg">#D4F8FAFC</color>
+    <color name="glass_overlay_stroke">#99FFFFFF</color>
+
+    <color name="text_primary">#18202B</color>
+    <color name="text_secondary">#5B6777</color>
+    <color name="text_muted">#8792A2</color>
+
+    <color name="accent_dark">#1C2430</color>
+    <color name="accent_blue">#2563EB</color>
+    <color name="accent_blue_soft">#1A2563EB</color>
+    <color name="accent_green">#16A34A</color>
+    <color name="accent_green_soft">#1F16A34A</color>
+    <color name="accent_amber">#D97706</color>
+    <color name="accent_amber_soft">#22D97706</color>
+    <color name="accent_red">#DC2626</color>
+    <color name="accent_red_soft">#1EDC2626</color>
+    <color name="divider">#1A1C2430</color>
+</resources>

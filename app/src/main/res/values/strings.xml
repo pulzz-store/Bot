@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asisten JP</string>
+    <string name="accessibility_service_label">Asisten JP Automasi</string>
+    <string name="accessibility_service_description">Membantu meneruskan (forward) pesan Jasa Post (JP) di WhatsApp Biasa secara otomatis berdasarkan kata kunci produk yang Anda atur.</string>
+    <string name="overlay_channel_name">Overlay Kontrol Asisten JP</string>
+</resources>
